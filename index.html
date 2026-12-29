@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Syed Moktar Ali — Assistant Accountant with experience in showroom management, e-commerce operations, customer relationship management and sales reporting.">
+  <meta name="theme-color" content="#101820">
+  <title>Syed Moktar Ali | Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17232d;--muted:#687783;--paper:#f4f6f7;--white:#fff;--navy:#101e2a;--navy2:#172b3a;--accent:#c59b62;--line:#e3e8eb;--soft:#edf1f3;--shadow:0 18px 50px rgba(16,30,42,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 44px));margin:auto}
+    .nav-wrap{position:sticky;top:0;z-index:10;background:rgba(244,246,247,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(227,232,235,.8)}nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:18px}.brand span{color:var(--accent)}.nav-links{display:flex;gap:27px;font-size:13px;font-weight:700;color:#52616c}.nav-links a:hover{color:#a87942}.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px}
+    .hero{background:var(--navy);color:white;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(197,155,98,.2);border-radius:50%;right:-130px;top:-230px;box-shadow:0 0 0 65px rgba(197,155,98,.035),0 0 0 130px rgba(197,155,98,.025)}.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(197,155,98,.18);border-radius:50%;right:130px;bottom:-240px}.hero-inner{min-height:610px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:50px;padding-top:70px;padding-bottom:80px;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700}.hero h1{font-family:Manrope,sans-serif;font-size:clamp(42px,6.2vw,76px);line-height:1.06;letter-spacing:-.065em;margin:18px 0 20px;max-width:760px}.hero h1 span{color:var(--accent)}.hero-copy{max-width:610px;color:#c2cbd1;font-size:16px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:7px;font-size:13px;font-weight:700;transition:.2s}.btn-primary{background:var(--accent);color:#17232d}.btn-primary:hover{background:#d5b17e;transform:translateY(-2px)}.btn-outline{border:1px solid #53616b;color:white}.btn-outline:hover{border-color:var(--accent);color:var(--accent)}.hero-card{justify-self:end;width:250px;height:290px;border:1px solid rgba(197,155,98,.45);border-radius:18px;background:linear-gradient(145deg,#1b3445,#122330);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 25px 70px rgba(0,0,0,.22);position:relative}.monogram{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);font:800 38px Manrope,sans-serif;letter-spacing:-.08em;background:rgba(197,155,98,.07)}.hero-card small{margin-top:22px;color:#c3cbd0;letter-spacing:.18em;text-transform:uppercase;font-size:9px}.hero-card strong{font:700 15px Manrope;margin-top:7px}.hero-card .card-line{width:35px;height:2px;background:var(--accent);margin-top:15px}
+    section{padding:94px 0}.section-kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#a87942;font-weight:800}.section-title{font:800 clamp(30px,4vw,43px)/1.15 Manrope,sans-serif;letter-spacing:-.05em;margin:10px 0 14px}.section-intro{color:var(--muted);max-width:650px;margin:0}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.about-aside{background:white;border:1px solid var(--line);border-radius:14px;padding:28px;box-shadow:var(--shadow)}.about-aside .big-number{font:800 54px Manrope;color:var(--accent);letter-spacing:-.07em}.about-aside h3{font:700 18px Manrope;margin:2px 0 8px}.about-aside p{font-size:13px;color:var(--muted);margin:0}.about-copy p{color:#5f6d77;margin:0 0 17px}.about-copy p:first-child{color:#33434e;font-size:17px}
+    .experience{background:#fff}.timeline{margin-top:45px;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.timeline-card{border:1px solid var(--line);border-radius:13px;padding:25px;background:#fff;position:relative;overflow:hidden;transition:.2s}.timeline-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5c2a7}.timeline-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent)}.step{font-size:10px;letter-spacing:.16em;color:#a87942;font-weight:800;text-transform:uppercase}.timeline-card h3{font:700 19px Manrope;margin:10px 0 5px}.timeline-card .dept{font-size:12px;color:#78858e;font-weight:700}.timeline-card p{font-size:13px;color:#64727c;margin:14px 0 0}.current{display:inline-block;margin-left:8px;background:#eaf2ed;color:#47785a;border-radius:20px;padding:3px 9px;font:700 9px "DM Sans";vertical-align:middle}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}.skill{background:#fff;border:1px solid var(--line);padding:21px 20px;border-radius:11px;font-size:14px;font-weight:700;display:flex;gap:12px;align-items:center}.skill-icon{width:34px;height:34px;border-radius:9px;background:#f4eee5;color:#a87942;display:grid;place-items:center;font-size:15px;flex:none}
+    .company{background:var(--navy);color:white}.company-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.company .section-intro{color:#b7c1c8}.company-mark{border:1px solid rgba(197,155,98,.35);border-radius:16px;padding:45px;text-align:center;background:linear-gradient(140deg,#1b3445,#132431)}.company-mark strong{font:800 clamp(32px,5vw,54px) Manrope;letter-spacing:-.06em}.company-mark span{display:block;color:var(--accent);font-size:12px;letter-spacing:.18em;margin-top:8px}
+    .contact{padding:85px 0}.contact-panel{background:white;border:1px solid var(--line);border-radius:16px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:30px;box-shadow:var(--shadow)}.contact-panel p{color:var(--muted);margin:8px 0 0}.contact-note{font-size:12px;color:#82909a;margin-top:14px}
+    footer{background:#0b1720;color:#aab5bc;padding:25px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-inner strong{color:#fff}
+    @media(max-width:800px){.nav-links{display:none;position:absolute;top:75px;left:0;right:0;background:#f4f6f7;padding:20px 24px 25px;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-btn{display:block}.hero-inner{grid-template-columns:1fr;min-height:auto;padding-top:75px;padding-bottom:65px}.hero-card{justify-self:start;width:100%;height:190px;flex-direction:row;gap:20px}.monogram{width:78px;height:78px;font-size:28px}.hero-card small{margin:0}.hero-card .card-line{display:none}.about-grid,.company-grid{grid-template-columns:1fr;gap:30px}.timeline{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.contact-panel{align-items:flex-start;flex-direction:column;padding:30px}section{padding:70px 0}}
+    @media(max-width:480px){.container{width:min(100% - 32px,1120px)}.hero h1{font-size:43px}.skills-grid{grid-template-columns:1fr}.nav{height:68px}.hero-copy{font-size:14px}.contact-panel .btn{width:100%}.footer-inner{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <nav class="container">
+      <a class="brand" href="#home">SMA<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#skills">EXPERTISE</a><a href="#contact">CONTACT</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    </nav>
+  </div>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">Professional Portfolio · Adlib – Changing Lifestyle</div>
+          <h1>Syed Moktar <span>Ali.</span></h1>
+          <p class="hero-copy">Assistant Accountant with a progressive professional journey across showroom sales, showroom management, e-commerce operations and customer relationship management.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experience">Explore My Journey</a>
+            <a class="btn btn-outline" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Syed Moktar Ali monogram">
+          <div class="monogram">SMA</div>
+          <div><small>Professional Profile</small><strong>Driven by Progress</strong></div>
+          <div class="card-line"></div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="section-kicker">01 / About Me</div>
+          <h2 class="section-title">A journey built on<br>growth & responsibility.</h2>
+          <div class="about-aside">
+            <div class="big-number">01</div>
+            <h3>One organization.<br>Multiple professional chapters.</h3>
+            <p>Growing through hands-on experience, continuous learning and a commitment to doing the work well.</p>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p>My professional journey began with <strong>Adlib – Changing Lifestyle</strong>, where I started my career in the Sales Department. This was my first professional experience and the foundation of my career.</p>
+          <p>Through dedication, hard work, responsibility and commitment, I gradually progressed within the organization. I initially worked as a Sales Executive and was later promoted to Showroom Manager, gaining valuable experience in showroom operations, sales management and team coordination.</p>
+          <p>After that, I had the opportunity to work at the Head Office in the E-commerce Department as an E-commerce Customer Relationship Manager. In this role, I developed experience in Customer Relationship Management (CRM), e-commerce operations and online sales management.</p>
+          <p>Through continuous learning, professional dedication and years of experience, I was subsequently promoted to the Accounts Department, where I am currently working as an <strong>Assistant Accountant</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="section-kicker">02 / Career Progression</div>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-intro">A career path shaped by practical responsibilities across retail operations, digital commerce and accounts.</p>
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="step">Chapter 01 · Sales Department</div>
+            <h3>Sales Associate</h3>
+            <div class="dept">Showroom Sales</div>
+            <p>Built a strong foundation in customer service, product presentation, retail sales and day-to-day showroom activities.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="step">Chapter 02 · Showroom Operations</div>
+            <h3>Showroom Manager</h3>
+            <div class="dept">Showroom Management</div>
+            <p>Handled showroom operations, sales management, team coordination and performance monitoring.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="step">Chapter 03 · Head Office</div>
+            <h3>E-commerce Customer Relationship Manager</h3>
+            <div class="dept">E-commerce Department</div>
+            <p>Worked with customer relationships, CRM processes, e-commerce operations and online sales management.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="step">Chapter 04 · Current Role</div>
+            <h3>Assistant Accountant <span class="current">CURRENT</span></h3>
+            <div class="dept">Accounts Department</div>
+            <p>Applying operational knowledge to accounts management, sales reporting, financial records and reporting responsibilities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-kicker">03 / Core Competencies</div>
+        <h2 class="section-title">Key Areas of Experience</h2>
+        <p class="section-intro">A cross-functional skill set developed through practical experience in different departments.</p>
+        <div class="skills-grid">
+          <div class="skill"><span class="skill-icon">↗</span>Showroom Sales &amp; Management</div>
+          <div class="skill"><span class="skill-icon">▣</span>E-commerce Operations</div>
+          <div class="skill"><span class="skill-icon">◎</span>Customer Relationship Management (CRM)</div>
+          <div class="skill"><span class="skill-icon">▤</span>Sales Reporting &amp; Analysis</div>
+          <div class="skill"><span class="skill-icon">⌂</span>Showroom-wise Sales Monitoring</div>
+          <div class="skill"><span class="skill-icon">⌁</span>Accounts Management &amp; Reporting</div>
+          <div class="skill"><span class="skill-icon">▧</span>Financial Record Keeping</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="company">
+      <div class="container company-grid">
+        <div>
+          <div class="section-kicker">04 / Professional Foundation</div>
+          <h2 class="section-title">Proud to grow with<br>Adlib.</h2>
+          <p class="section-intro">My professional journey has been shaped by the opportunities, challenges and responsibilities I have experienced at Adlib – Changing Lifestyle. Each role has added a new perspective and strengthened my commitment to continuous growth.</p>
+        </div>
+        <div class="company-mark">
+          <strong>ADLIB</strong>
+          <span>CHANGING LIFESTYLE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <div class="section-kicker">05 / Contact</div>
+            <h2 class="section-title">Let’s connect.</h2>
+            <p>Thank you for taking the time to explore my professional portfolio.</p>
+            <div class="contact-note">Contact details can be added here when you are ready to publish.</div>
+          </div>
+          <a class="btn btn-primary" href="mailto:">Contact Me&nbsp; ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Syed Moktar Ali</strong> · Professional Portfolio</div>
+      <div>© <span id="year"></span> All rights reserved.</div>
+    </div>
+  </footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
